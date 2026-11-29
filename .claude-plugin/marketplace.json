@@ -1,0 +1,17 @@
+{
+  "name": "contextdb",
+  "owner": {
+    "name": "Atoms AI"
+  },
+  "metadata": {
+    "description": "ContextDB: verified long-term memory for AI agents."
+  },
+  "plugins": [
+    {
+      "name": "contextdb",
+      "source": "./contextdb",
+      "description": "Long-term memory for Claude that knows where each fact came from, with an act, ask, or abstain check before consequential actions.",
+      "category": "productivity"
+    }
+  ]
+}

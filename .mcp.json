@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "contextdb": {
+      "type": "http",
       "url": "https://api.contextdb.ai/mcp"
     }
   }

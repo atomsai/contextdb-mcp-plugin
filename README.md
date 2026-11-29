@@ -1,6 +1,14 @@
-# MCP Customer Memory Connector & Agent Skills for AI Agents — ContextDB
+# ContextDB: verified long-term memory for AI agents
 
 [![ContextDB MCP connector on Glama](https://glama.ai/mcp/connectors/io.github.atomsai/contextdb-memory/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.atomsai/contextdb-memory)
+
+ContextDB gives AI agents long-term memory that records where each fact came from, and checks that memory before a consequential action such as a booking, a refund, or an outbound email. Every pre-action check returns `act`, `ask`, or `abstain`:
+
+```json
+{ "decision_id": "dec_7f2a", "outcome": "ask", "memories": [], "pending_confirmation_ids": ["mem_31c9"] }
+```
+
+`ask` means a matching fact exists but still waits for the user's confirmation, so the agent asks before it acts.
 
 ContextDB is an OAuth 2.1 Streamable HTTP MCP connector (`https://api.contextdb.ai/mcp`) and composable Agent Skills pack that gives Cursor, Claude Code, Codex, VS Code, ChatGPT, Claude, Grok, and Lovable nine scoped customer-memory and continuity tools. It assembles turn-start continuity in one call (`get_context`), manages rolling session notes and named pinned working blocks with memory-pressure signals (`session_note`), remembers and evolves sourced facts (`user_stated`, `agent_inferred`, `third_party`) with hybrid BM25 + semantic search and point-in-time `as_of` filters, checks slot-scoped evidence before actions (`recall_for_action` -> `act` / `ask` / `abstain`), records user confirmation, and forgets selected memory without exposing a project-wide API key to the client.
 
@@ -33,6 +41,13 @@ claude mcp add --transport http contextdb https://api.contextdb.ai/mcp
 ```
 
 Then run `/mcp` inside a Claude Code session (or `claude mcp login contextdb` in recent CLI releases) to complete browser OAuth sign-in. Claude-compatible projects can also load this repository's `.mcp.json`.
+
+Or install the ContextDB plugin, which bundles the connector with the three skills below:
+
+```bash
+claude plugin marketplace add atomsai/contextdb-mcp-plugin
+claude plugin install contextdb@contextdb
+```
 
 ### OpenAI Codex CLI
 
