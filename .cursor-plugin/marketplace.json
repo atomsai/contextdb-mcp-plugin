@@ -1,0 +1,16 @@
+{
+  "name": "contextdb",
+  "owner": {
+    "name": "Atoms AI"
+  },
+  "metadata": {
+    "description": "ContextDB: verified long-term memory for AI agents."
+  },
+  "plugins": [
+    {
+      "name": "contextdb",
+      "source": ".",
+      "description": "Verified long-term memory for Cursor with epistemic provenance, turn-start continuity, and slot-scoped pre-action verification (act, ask, or abstain)."
+    }
+  ]
+}
