@@ -1,0 +1,31 @@
+{
+  "name": "contextdb",
+  "displayName": "ContextDB",
+  "version": "1.2.0",
+  "description": "Verified long-term memory for AI agents: remember sourced preferences, assemble turn-start context, and check memory (act, ask, or abstain) before consequential actions via OAuth 2.1 Streamable HTTP MCP.",
+  "author": {
+    "name": "Atoms AI",
+    "url": "https://contextdb.ai"
+  },
+  "homepage": "https://contextdb.ai/mcp",
+  "documentationUrl": "https://contextdb.ai/docs",
+  "supportUrl": "https://contextdb.ai/legal#support",
+  "privacyPolicyUrl": "https://contextdb.ai/legal#privacy",
+  "termsOfServiceUrl": "https://contextdb.ai/legal",
+  "repository": "https://github.com/atomsai/contextdb-mcp-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ai-agent-memory",
+    "long-term-memory",
+    "persistent-memory",
+    "context-continuity",
+    "working-memory",
+    "fact-provenance",
+    "action-verification",
+    "context-compaction",
+    "mcp"
+  ],
+  "icon": "assets/contextdb-icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

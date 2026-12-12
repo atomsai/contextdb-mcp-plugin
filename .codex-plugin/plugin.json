@@ -1,0 +1,53 @@
+{
+  "name": "contextdb",
+  "version": "1.2.0",
+  "description": "Persistent memory and context continuity across sessions: remember sourced facts, assemble turn-start context, and verify memory (act, ask, or abstain) before consequential actions.",
+  "author": {
+    "name": "Atoms AI",
+    "url": "https://contextdb.ai"
+  },
+  "homepage": "https://contextdb.ai/mcp",
+  "repository": "https://github.com/atomsai/contextdb-mcp-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ai-agent-memory",
+    "long-term-memory",
+    "persistent-memory",
+    "context-continuity",
+    "working-memory",
+    "fact-provenance",
+    "action-verification",
+    "context-compaction",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ContextDB",
+    "shortDescription": "Verified memory across chats",
+    "longDescription": "ContextDB gives Codex persistent memory and session continuity for one ContextDB project. Load saved preferences and active session context at the start of a session, keep named pinned working blocks during long tasks, save or evolve facts with epistemic source tracking (user_stated, agent_inferred, third_party), search saved memory with keyword and point-in-time filters, and verify memory before a consequential action. Each pre-action check returns act, ask, or abstain. Act is advice, not permission, so verify that the returned memory matches the step and enforce authorization in the host. You sign in with your ContextDB account via OAuth 2.1 and pick one project, so no project API key is stored locally. ContextDB Cloud is a hosted alpha with no uptime SLA.",
+    "developerName": "Atoms AI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Load persistent preferences and active session context in one call",
+      "Maintain pinned working notes during long tasks",
+      "Remember and evolve durable facts with source tracking",
+      "Search saved memory by keyword, identifier, or date",
+      "Check memory before an action: act, ask, or abstain",
+      "Confirm pending facts or forget saved memory"
+    ],
+    "defaultPrompt": [
+      "Load my saved preferences and active session context.",
+      "Remember that I prefer Thursday afternoon appointments.",
+      "Before booking, check which appointment preferences are confirmed."
+    ],
+    "websiteURL": "https://contextdb.ai/mcp",
+    "supportURL": "https://contextdb.ai/legal#support",
+    "privacyPolicyURL": "https://contextdb.ai/legal#privacy",
+    "termsOfServiceURL": "https://contextdb.ai/legal",
+    "logo": "./assets/contextdb-icon.png",
+    "logoDark": "./assets/contextdb-icon.png",
+    "composerIcon": "./assets/contextdb-icon.png",
+    "composerIconDark": "./assets/contextdb-icon.png"
+  }
+}
