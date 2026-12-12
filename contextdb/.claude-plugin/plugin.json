@@ -1,5 +1,5 @@
 {
-  "name": "contextdb",
+  "name": "contextdb-memory",
   "displayName": "ContextDB",
   "version": "1.2.0",
   "description": "Long-term memory for Claude over MCP 2026-07-28 with MCP Apps ui:// views, Shared Spaces, fact provenance, turn-start context, and act, ask, or abstain checks before consequential actions.",
@@ -8,11 +8,7 @@
     "url": "https://contextdb.ai"
   },
   "homepage": "https://contextdb.ai/mcp",
-  "documentationUrl": "https://contextdb.ai/docs",
-  "supportUrl": "https://contextdb.ai/legal#support",
-  "privacyPolicyUrl": "https://contextdb.ai/legal#privacy",
-  "termsOfServiceUrl": "https://contextdb.ai/legal",
-  "icon": "assets/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/atomsai/contextdb-mcp-plugin",
   "license": "Apache-2.0",
   "keywords": [
