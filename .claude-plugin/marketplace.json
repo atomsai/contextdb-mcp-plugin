@@ -1,5 +1,5 @@
 {
-  "name": "contextdb",
+  "name": "contextdb-memory",
   "owner": {
     "name": "Atoms AI"
   },
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "contextdb",
+      "name": "contextdb-memory",
       "source": "./contextdb",
       "description": "Long-term memory for Claude that knows where each fact came from, with an act, ask, or abstain check before consequential actions.",
       "category": "productivity"
