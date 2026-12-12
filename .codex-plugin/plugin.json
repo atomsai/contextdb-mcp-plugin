@@ -1,7 +1,7 @@
 {
   "name": "contextdb",
   "version": "1.2.0",
-  "description": "Persistent memory and context continuity across sessions: remember sourced facts, assemble turn-start context, and verify memory (act, ask, or abstain) before consequential actions.",
+  "description": "Persistent memory and context continuity across sessions over MCP 2026-07-28 with MCP Apps ui:// views, Shared Spaces, and pre-action verification (act, ask, or abstain).",
   "author": {
     "name": "Atoms AI",
     "url": "https://contextdb.ai"

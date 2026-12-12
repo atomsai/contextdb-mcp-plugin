@@ -2,7 +2,7 @@
   "name": "contextdb",
   "displayName": "ContextDB",
   "version": "1.2.0",
-  "description": "Verified long-term memory for AI agents: remember sourced preferences, assemble turn-start context, and check memory (act, ask, or abstain) before consequential actions.",
+  "description": "Verified long-term memory for AI agents over MCP 2026-07-28 with MCP Apps ui:// views, Shared Spaces, turn-start context, and pre-action verification (act, ask, or abstain).",
   "author": {
     "name": "Atoms AI",
     "url": "https://contextdb.ai"

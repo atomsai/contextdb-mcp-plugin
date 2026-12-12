@@ -142,7 +142,7 @@ Install only the task skills your workflow needs. Remove any skill at any time b
 | [`contextdb-action-gate`](skills/contextdb-action-gate/SKILL.md) | Gate consequential actions with slot-scoped `recall_for_action` (`entity`+`attribute`), `confirm`, and `act`/`ask`/`abstain` | `mkdir -p ~/.cursor/skills/contextdb-action-gate && curl -fsSL https://raw.githubusercontent.com/atomsai/contextdb-mcp-plugin/main/skills/contextdb-action-gate/SKILL.md -o ~/.cursor/skills/contextdb-action-gate/SKILL.md` |
 | [`contextdb-compaction`](skills/contextdb-compaction/SKILL.md) | Persist sourced facts before context compaction/summarization and verify with `recall_for_action` afterwards | `mkdir -p ~/.cursor/skills/contextdb-compaction && curl -fsSL https://raw.githubusercontent.com/atomsai/contextdb-mcp-plugin/main/skills/contextdb-compaction/SKILL.md -o ~/.cursor/skills/contextdb-compaction/SKILL.md` |
 
-The [offline compaction proof](examples/compaction-proof/) runs on the Apache-2.0 `pycontextdb` SDK (`0.4.9`) and verifies that:
+The [offline compaction proof](examples/compaction-proof/) runs on the Apache-2.0 `pycontextdb` SDK (`0.4.10`) and verifies that:
 
 - the customer's own words produce `act`;
 - the agent's own summary produces `ask`;
@@ -166,11 +166,11 @@ Copy this block into your repository's `AGENTS.md` or `CLAUDE.md` **only after**
 - One-hour access tokens and rotating 30-day refresh tokens
 - Immediate grant and token revocation (`https://app.contextdb.ai/settings`)
 - Exact project consent, `memory:read` / `memory:write` scope filtering, and destructive-tool annotations
-- Stateless Streamable HTTP (`POST /mcp`, JSON-RPC 2.0, MCP protocol `2025-11-25`, compatible with `2025-06-18` and `2025-03-26`); tools-only (no SSE, sessions, resumability, resources, or server-initiated messages)
+- Stateless Streamable HTTP (`POST /mcp`, JSON-RPC 2.0, MCP protocol `2026-07-28`, compatible with `2025-11-25`, `2025-06-18`, and `2025-03-26`), with MCP Apps interactive `ui://` resources (`ui://contextdb/memory-vault` and `ui://contextdb/action-gate`) and Shared Spaces support (no SSE, sessions, resumability, or server-initiated messages)
 
 ## Current status and limitations
 
-ContextDB Cloud and the OAuth MCP connector are **Hosted Alpha** with no availability SLA, no SOC 2 / HIPAA / BAA certification, and staged/inactive billing (free tier includes 100 active profiles and 10,000 operations/month). The server is published in the official MCP Registry under DNS-verified `ai.contextdb/memory@0.3.0` (legacy GitHub namespace alias: `io.github.atomsai/contextdb-memory@0.2.0`), listed on [Cursor Directory](https://cursor.directory/plugins/contextdb), and published live in the OpenAI ChatGPT plugin portal (`v1.2.0`).
+ContextDB Cloud and the OAuth MCP connector are **Hosted Alpha** with no availability SLA, no SOC 2 / HIPAA / BAA certification, and staged/inactive billing (free tier includes 100 active profiles and 10,000 operations/month). The server is published in the official MCP Registry under DNS-verified `ai.contextdb/memory@0.4.0` (legacy GitHub namespace alias: `io.github.atomsai/contextdb-memory@0.2.0`), listed on [Cursor Directory](https://cursor.directory/plugins/contextdb), and published live in the OpenAI ChatGPT plugin portal (`v1.2.0`).
 
 ## OpenAI plugin package
 
@@ -194,7 +194,7 @@ zip -r contextdb-openai-plugin-1.2.0.zip plugin.json mcp.json assets README.md L
 - [Official MCP Registry entry (`ai.contextdb/memory`)](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.contextdb)
 - [A2A Agent Card](https://contextdb.ai/.well-known/agent-card.json)
 - [Authentication guide (`auth.md`)](https://contextdb.ai/auth.md)
-- [Open-source `pycontextdb` Python SDK (`0.4.9`)](https://pypi.org/project/pycontextdb/) ([GitHub](https://github.com/atomsai/contextdb))
+- [Open-source `pycontextdb` Python SDK (`0.4.10`)](https://pypi.org/project/pycontextdb/) ([GitHub](https://github.com/atomsai/contextdb))
 
 ## FAQ
 
