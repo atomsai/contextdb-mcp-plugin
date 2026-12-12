@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "app-6aba3c6327a08191969f9d1a49043238",
-  "description": "Persistent memory and context continuity across chats: remember preferences, assemble session context, evolve facts, and verify evidence (act, ask, abstain) before consequential actions.",
+  "description": "Persistent memory and context continuity across chats over MCP 2026-07-28 with MCP Apps ui:// views, Shared Spaces, and pre-action verification (act, ask, abstain).",
   "version": "1.2.0",
   "author": {
     "name": "Atoms AI",

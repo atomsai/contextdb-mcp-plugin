@@ -2,7 +2,7 @@
   "name": "contextdb",
   "displayName": "ContextDB",
   "version": "1.2.0",
-  "description": "Long-term memory for Claude that knows where each fact came from: save preferences and facts with their source, load session context in one call, and check memory before a booking, refund, or email. Each check returns act, ask, or abstain.",
+  "description": "Long-term memory for Claude over MCP 2026-07-28 with MCP Apps ui:// views, Shared Spaces, fact provenance, turn-start context, and act, ask, or abstain checks before consequential actions.",
   "author": {
     "name": "Atoms AI",
     "url": "https://contextdb.ai"
